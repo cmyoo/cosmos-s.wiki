@@ -1,25 +1,25 @@
 ### Structure 
-* Main file: \
-  "cosmos_s.cpp"
+* Main file: 
+  * "cosmos_s.cpp"
 
-* Header file: \ 
-  "cosmos_s.h": main header file
+* Header file:  
+  * "cosmos_s.h": main header file
 
-* Definitions: \
-  "cosmos_s_bssn.cpp": calculation of r.h.s of evolution equations and flux terms \
-  "cosmos_s_initial.cpp": initial conditions and settings \
-  "cosmos_s_output.cpp": output functions \
-  "cosmos_s_boundary.cpp": boundary conditions \
-  "cosmos_s_ipol.cpp": interpolation functions with Lagrange interpolation \
-  "cosmos_s_fluid.cpp": functions for fluid treatment \
-  "cosmos_s_fmr.cpp": higher layer treatment for the mesh refinement \
+* Definitions: 
+  * "cosmos_s_bssn.cpp": calculation of r.h.s of evolution equations and flux terms 
+  * "cosmos_s_initial.cpp": initial conditions and settings 
+  * "cosmos_s_output.cpp": output functions 
+  * "cosmos_s_boundary.cpp": boundary conditions 
+  * "cosmos_s_ipol.cpp": interpolation functions with Lagrange interpolation 
+  * "cosmos_s_fluid.cpp": functions for fluid treatment 
+  * "cosmos_s_fmr.cpp": higher layer treatment for the mesh refinement 
 
-* Makefile:  \
-  "makefile"
+* Makefile:  
+  * "makefile"
 
-* Parameter files: \
-  "par_ini.d": main parameter setting \
-  "par_fmr.d": mesh-refinement parameter setting 
+* Parameter files: 
+  * "par_ini.d": main parameter setting 
+  * "par_fmr.d": mesh-refinement parameter setting 
 
 ### Compile and run
 
