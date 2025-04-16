@@ -15,3 +15,21 @@ We will not go into the details of the setup here, so please refer to the follow
 
 ### How to check the result
 * Check the [files expected to be generated](Compile-and-run-(COSMOS)#files-expected-to-be-generated).
+
+* Run the code from the initial condition described in [typeIIB.pdf](https://github.com/user-attachments/files/19772514/typeIIB.pdf), and check the horizon trajectories (Fig. 2 in [typeIIB.pdf](https://github.com/user-attachments/files/19772514/typeIIB.pdf)). 
+  * Change the parameter "maximum step of the main loop" in "par_ini.d" to a sufficiently large number. /
+  * Set the value of the line indicated by “0:no continue 1:continue” to 0. 
+  * Run and wait for a while (it would take some time). 
+  * Plot the horizon trajectory. \
+   The gnuplot command is the following: \
+`set style line 1 linetype 1 linewidth 3.00 ` \
+`set style line 2 linetype 2 linewidth 3.00 ` \
+`plot "out_horizon_00.dat" ind 0 usi 2:1 ti "past-trapping" with l ls 1,\` \
+`"out_horizon_00.dat" ind 0 usi 4:1 ti "" with l ls 1,\` \
+`"out_horizon_00.dat" ind 0 usi 6:1 ti "" with l ls 1,\` \
+`"out_horizon_00.dat" ind 0 usi 8:1 ti "" with l ls 1,\` \
+`"out_horizon_00.dat" ind 0 usi 10:1 ti "" with l ls 1,\` \
+`"out_horizon_00.dat" ind 0 usi 12:1 ti "future-trapping" with l ls 2,\` \
+`"out_horizon_00.dat" ind 0 usi 14:1 ti "" with l ls 2,\` \
+`"out_horizon_00.dat" ind 0 usi 16:1 ti "" with l ls 2,\` \
+`"out_horizon_00.dat" ind 0 usi 18:1 ti "" with l ls 2`  
