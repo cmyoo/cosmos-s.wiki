@@ -8,4 +8,4 @@ Please visit [https://sites.google.com/view/cosmoscode/](https://sites.google.co
 
 * [Adiabatic spherically symmetric initial fluctuation](Adiabatic-spherically-symmetric-initial-fluctuation)
 * [Spherically symmetric iso-curvature](Spherically-symmetric-isocurvature)
-* Type II-B PBH formation
+* [Type II-B PBH formation](Type-II%E2%80%90B-PBH-formation)
