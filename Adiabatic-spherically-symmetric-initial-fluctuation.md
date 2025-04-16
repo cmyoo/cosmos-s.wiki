@@ -17,9 +17,10 @@ We will not go into the details of the setup here, so please refer to the follow
 * Check the [files expected to be generated](Compile-and-run-(COSMOS)#files-expected-to-be-generated).
 
 * Plot the lapse function as a function of $z$ by using the 1st and 2nd columns in "out_jkz.dat". \
-The gnuplot command to get the left panel in Fig. 2 in  [adiabatic_spherical_s.pdf](https://github.com/user-attachments/files/19771507/adiabatic_spherical_s.pdf) is the following. \
+The gnuplot command is the following. \
 `plot \` \
 `"out_jkz.dat" ind 0 usi 1:2 ti "lowest layer" with l,\` \
 `"out_jkz.dat" ind 1 usi 1:2 ti "1st FMR layer" with l,\` \
-`"out_jkz.dat" ind 2 usi 1:2 ti "2nd FMR layer" with l,\` \
-`"out_jkz.dat" ind 3 usi 1:2 ti "3rd FMR layer" with l` \
+`"out_jkz.dat" ind 2 usi 1:2 ti "2nd FMR layer" with l` \
+Then one can find the following result: \
+![image](https://github.com/user-attachments/assets/9d21af98-688e-4589-94ce-36162e4be027)
