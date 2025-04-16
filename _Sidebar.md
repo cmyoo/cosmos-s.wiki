@@ -5,4 +5,5 @@
 * [Examples](Examples)
   * [Adiabatic spherically symmetric initial fluctuation](Adiabatic-spherically-symmetric-initial-fluctuation)
   * [Spherically symmetric isocurvatu](Spherically-symmetric-isocurvature)
+  * [Type II-B PBH formation](Type-II%E2%80%90B-PBH-formation)
 * [Support,-contributions,-contact](Support,-contributions,-contact)
