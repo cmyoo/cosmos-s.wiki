@@ -26,3 +26,12 @@ The gnuplot command is the following. \
 Then one can find the following result: \
 ![image](https://github.com/user-attachments/assets/aa6775b0-261a-4f11-b85c-da0cdc21a526)
 
+* Plot the scalar filed as a function of $z$ by using the 1st and 47th columns in "out_jkz.dat". \
+The gnuplot command is the following. \
+`plot \` \
+`"out_jkz.dat" ind 0 usi 1:47 ti "lowest layer" with l,\` \
+`"out_jkz.dat" ind 1 usi 1:47 ti "1st FMR layer" with l,\` \
+`"out_jkz.dat" ind 2 usi 1:47 ti "2nd FMR layer" with l,\` \
+`"out_jkz.dat" ind 2 usi 1:47 ti "3rd FMR layer" with l` \
+Then one can find the following result: \
+![image](https://github.com/user-attachments/assets/d47d4393-b9dc-4809-ab90-06f3441f7495)
