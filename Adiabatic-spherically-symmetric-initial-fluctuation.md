@@ -1,5 +1,5 @@
 Here we will only describe how to perform test calculations and how to check them. \
-We will not go into the details of the setup here, so please refer to the following PDF file in the source directory.: [adiabatic_spherical_s.pdf](https://github.com/user-attachments/files/19771507/adiabatic_spherical_s.pdf) \
+We will not go into the details of the setup here, so please refer to the following PDF file in the source directory.: [adiabatic_spherical_s.pdf](https://github.com/user-attachments/files/19771507/adiabatic_spherical_s.pdf). 
 
 ### Additional initial data file
 * "ini_all.dat": the data file describing the system soon after the horizon formation. \
@@ -11,7 +11,7 @@ We will not go into the details of the setup here, so please refer to the follow
 3. (If needed) Appropriately rewrite the "makefile". 
 4. Compile it by "make". 
 5. (If needed) Set the number of threads you use by "export OMP_NUM_THREADS=\#". 
-6. Run it by "./cosmos". 
+6. Run it by "./cosmos_s". 
 
 ### How to check the result
 * Check the [files expected to be generated](Compile-and-run-(COSMOS)#files-expected-to-be-generated).
