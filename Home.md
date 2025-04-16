@@ -7,5 +7,5 @@ Please visit [https://sites.google.com/view/cosmoscode/](https://sites.google.co
 ### Samples for test runs in COSMOS-S (1+1 dimensional spherical simulation)
 
 * [Adiabatic spherically symmetric initial fluctuation](Adiabatic-spherically-symmetric-initial-fluctuation)
-* [Spherically symmetric iso-curvature]()
+* [Spherically symmetric iso-curvature](Spherically-symmetric-isocurvature)
 * Type II-B PBH formation
