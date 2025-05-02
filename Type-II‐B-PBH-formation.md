@@ -14,7 +14,7 @@ We will not go into the details of the setup here, so please refer to the follow
 6. Run it by "./cosmos_s". 
 
 ### How to check the result
-* Check the [files expected to be generated](Compile-and-run-(COSMOS)#files-expected-to-be-generated).
+* Check the [files expected to be generated](Compile-and-run-(COSMOS‐S)#files-expected-to-be-generated).
 
 * Check the contents of the file "out_diff.dat". \
   The values show the differences from the expected values listed in "exp_jkz.dat". \
