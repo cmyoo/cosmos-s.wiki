@@ -16,6 +16,12 @@ We will not go into the details of the setup here, so please refer to the follow
 ### How to check the result
 * Check the [files expected to be generated](Compile-and-run-(COSMOS)#files-expected-to-be-generated).
 
+* Check the contents of the file "out_diff.dat". \
+  The values show the differences from the expected values listed in "exp_jkz.dat". \
+  The values are expected to be less than $\sim 10^{-10}$. \
+  (Most of the values are expected to be at a level of machine precision. \
+  But values of constraint violations, such as "ham", "hamn", "nM_z", and "M_z", may be slightly larger due to cancellation errors). 
+
 * Run the code from the initial condition described in [typeIIB.pdf](https://github.com/user-attachments/files/19772514/typeIIB.pdf), and check the horizon trajectories (Fig. 2 in [typeIIB.pdf](https://github.com/user-attachments/files/19772514/typeIIB.pdf)). 
   * Change the parameter "maximum step of the main loop" in "par_ini.d" to a sufficiently large number. /
   * Set the value of the line indicated by “0:no continue 1:continue” to 0. 
