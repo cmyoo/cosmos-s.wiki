@@ -18,7 +18,7 @@ We will not go into the details of the setup here, so please refer to the follow
 
 * Check the contents of the file "out_diff.dat". \
   The values show the difference from the expected values listed in "exp_jkz.dat". \
-  The values are expected to be less than $\sim10^{-10}$. \
+  The values are expected to be less than $\sim 10^{-10}$. \
   (Most of the values are expected to be at a level of machine precision. \
   But values of constraint violations, such as "ham", "hamn", "nM_z", and "M_z", may be slightly larger due to cancellation errors). 
 
