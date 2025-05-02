@@ -36,3 +36,5 @@
 * "out_const.dat": Time evolution of constraint violations
 * "out_horizon_xx.dat": Time evolution of the horizon radius on the xx-th layer
 * "out_all.dat": Data file that can be used as an initial data file to continue the time evolution
+* (Only for examples) "out_diff.dat": The differences from the expected values listed in "exp_jkz.dat". 
+
