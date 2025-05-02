@@ -16,6 +16,12 @@ We will not go into the details of the setup here, so please refer to the follow
 ### How to check the result
 * Check the [files expected to be generated](Compile-and-run-(COSMOS)#files-expected-to-be-generated).
 
+* Check the contents of the file "out_diff.dat". \
+  The values show the difference from the expected values listed in "exp_jkz.dat". \
+  The values are expected to be less than $\sim10^{-10}$. \
+  (Most of the values are expected to be at a level of machine precision. \
+  But values of constraint violations, such as "ham", "hamn", "nM_z", and "M_z", may be slightly larger due to cancellation errors). 
+
 * Plot the lapse function as a function of $z$ by using the 1st and 2nd columns in "out_jkz.dat". \
 The gnuplot command is the following. \
 `plot \` \
