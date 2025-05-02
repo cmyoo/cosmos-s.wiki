@@ -3,7 +3,7 @@ We will not go into the details of the setup here, so please refer to the follow
 
 ### Additional initial data file
 * "ini_all.dat": the data file describing the system around $t=25L$. \
-  In the default setting, the time evolution starts from the data given by the data file "ini all.dat". 
+  In the default setting, the time evolution starts from the data given by the data file "ini_all.dat". 
 
 ### How to compile and run
 1. Check if your computer meets the [required system environments](Required-system-environments).
